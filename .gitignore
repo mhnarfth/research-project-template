@@ -1,0 +1,39 @@
+# secrets / real paths / real entity names
+config/local_paths.py
+
+# notebooks — commit the .py; jupytext keeps them notebook-openable
+*.ipynb
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# regenerable or restricted artifacts
+outputs/
+data/*
+!data/README.md
+*.npz
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# raster figures — PDFs are committed
+results/figures/*.png
+
+# latex build
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+paper/*.fls
+paper/*.fdb_latexmk
+paper/main.pdf
+
+# os
+.DS_Store
